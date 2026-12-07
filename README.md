@@ -8,7 +8,7 @@ Apps like Blinkit, Zepto and Instamart live on repeat orders, so I looked at it 
 
 I did it end to end: Excel for the first look, SQL for loading and analysis, Python for checking and charts, and Tableau for the dashboard.
 
-Interactive dashboard: [Tableau Public link]
+Interactive dashboard: [Restock Rhythm on Tableau Public](https://public.tableau.com/app/profile/dheeraj.singh4786/viz/Restock_Rhythm_Dashboard2/CustomerHabits)
 
 ![Dashboard page 1](images/dashboard_page1.png)
 

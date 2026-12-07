@@ -101,4 +101,4 @@ If I had more time, I'd group customers by how often they order (weekly, monthly
 
 ---
 
-I'm Dheeraj, based in Noida, and I'm looking for Data Analyst roles. Feedback is welcome, and you can find me on [LinkedIn link].
+I'm Dheeraj, based in Noida, and I'm looking for Data Analyst roles. Feedback is welcome, and you can find me on [LinkedIn](https://www.linkedin.com/in/dheeraj-singh-03b0881ba).

@@ -1,0 +1,135 @@
+aisle,total_items,reordered_items,reorder_rate_pct
+milk,923659,722128,78.18
+"water seltzer sparkling water",878150,640988,72.99
+"fresh fruits",3792661,2726251,71.88
+eggs,472009,333408,70.64
+"soy lactosefree",664493,460069,69.24
+"packaged produce",289488,200319,69.20
+yogurt,1507583,1034957,68.65
+cream,330358,226356,68.52
+bread,608469,408010,67.06
+refrigerated,599109,397213,66.30
+"breakfast bakery",260621,169743,65.13
+"energy sports drinks",108357,70375,64.95
+"packaged vegetables fruits",1843806,1178700,63.93
+"soft drinks",373816,238981,63.93
+"white wines",31646,19998,63.19
+"frozen breakfast",242492,152086,62.72
+"cat food care",66306,41259,62.23
+"trail mix snack mix",37053,23005,62.09
+"prepared meals",103165,63995,62.03
+"bulk dried fruits vegetables",18093,11214,61.98
+coffee,215467,133477,61.95
+"poultry counter",134722,82690,61.38
+"tofu meat alternatives",134597,82033,60.95
+"fresh dips tapenades",370827,225574,60.83
+"lunch meat",412087,249963,60.66
+"packaged poultry",124045,74524,60.08
+granola,105762,63316,59.87
+"energy granola bars",473835,283351,59.80
+"prepared soups salads",74864,44666,59.66
+"fresh vegetables",3568630,2123540,59.51
+"fruit vegetable snacks",182498,108180,59.28
+"juice nectars",348283,206348,59.25
+"popcorn jerky",170441,100923,59.21
+"chips pretzels",753739,444036,58.91
+"baby food formula",395654,233042,58.90
+"breakfast bars pastries",75004,44008,58.67
+"packaged cheese",1021462,598280,58.57
+"frozen pizza",169879,98878,58.20
+butter,264892,152865,57.71
+"candy chocolate",312020,178783,57.30
+spirits,29069,16652,57.28
+cereal,393787,225338,57.22
+crackers,478430,272645,56.99
+"beers coolers",50496,28627,56.69
+"dog food care",35915,20335,56.62
+"other creams cheeses",320827,181540,56.59
+"canned fruit applesauce",91193,51339,56.30
+"mint gum",23626,13263,56.14
+"frozen meals",408520,228222,55.87
+"hot dogs bacon sausage",318468,177380,55.70
+"refrigerated pudding desserts",39420,21823,55.36
+"tortillas flat bread",201650,111226,55.16
+"baby accessories",8466,4669,55.15
+"red wines",36424,20034,55.00
+"cookies cakes",244045,134064,54.93
+"frozen vegan vegetarian",104096,56680,54.45
+"packaged meat",35391,19212,54.28
+"frozen produce",545107,295616,54.23
+"frozen breads doughs",41740,22543,54.01
+"meat counter",74046,39533,53.39
+"bulk grains rice dried goods",17839,9522,53.38
+"buns rolls",118069,62738,53.14
+"frozen meat seafood",75083,39837,53.06
+"paper goods",255690,135265,52.90
+tea,258717,136504,52.76
+"frozen appetizers sides",203452,107122,52.65
+"nuts seeds dried fruit",319019,165685,51.94
+"fresh herbs",393793,203786,51.75
+"seafood counter",30726,15895,51.73
+"diapers wipes",25714,13116,51.01
+"packaged seafood",21840,11115,50.89
+"canned meals beans",282088,142744,50.60
+"protein meal replacements",38211,19332,50.59
+"fresh pasta",38355,19396,50.57
+"hot cereal pancake mixes",164516,82215,49.97
+"bakery desserts",36372,18163,49.94
+"ice cream ice",521101,256194,49.16
+"instant foods",210604,103244,49.02
+"specialty cheeses",86364,42297,48.98
+spreads,301502,147115,48.79
+"specialty wines champagnes",11659,5681,48.73
+"pasta sauce",228123,109559,48.03
+"canned meat seafood",70287,33658,47.89
+"preserved dips spreads",113879,53525,47.00
+"dry pasta",277935,126283,45.44
+"frozen juice",5147,2327,45.21
+"pickled goods olives",117521,52730,44.87
+digestion,28078,12520,44.59
+"plates bowls cups flatware",45307,19968,44.07
+"frozen dessert",20241,8553,42.26
+"canned jarred vegetables",309716,130861,42.25
+"soup broth bouillon",361573,152715,42.24
+laundry,98990,40337,40.75
+other,38086,15503,40.71
+"cocoa drink mixes",22276,9066,40.70
+"indian foods",16620,6715,40.40
+"grains rice dried goods",150323,59984,39.90
+"latino foods",78495,31286,39.86
+"kosher foods",12426,4951,39.84
+missing,77396,30519,39.43
+"dish detergents",98797,38904,39.38
+"doughs gelatins bake mixes",110847,43653,39.38
+"honeys syrups nectars",69790,25099,35.96
+"oils vinegars",256086,90055,35.17
+"asian foods",173614,60986,35.13
+"muscles joints pain relief",19580,6723,34.34
+"salad dressing toppings",104050,35594,34.21
+"trash bags liners",33702,11357,33.70
+"body lotions soap",42905,14176,33.04
+"oral hygiene",66819,21600,32.33
+"feminine care",20801,6687,32.15
+soap,66832,21397,32.02
+"facial care",12915,4113,31.85
+"vitamins supplements",47028,14681,31.22
+"air fresheners candles",20918,6500,31.07
+condiments,231792,71833,30.99
+"baking ingredients",339780,103784,30.54
+"baby bath body care",8909,2626,29.48
+"cleaning products",124371,36054,28.99
+"marinades meat preparation",65415,18402,28.13
+"ice cream toppings",11706,3140,26.82
+"shave needs",10876,2864,26.33
+"food storage",68852,17585,25.54
+"more household",18405,4603,25.01
+"hair care",33482,8262,24.68
+"skin care",10698,2598,24.28
+deodorants,15673,3743,23.88
+"cold flu allergy",27407,6450,23.53
+"eye ear care",9522,2100,22.05
+beauty,6455,1374,21.29
+"first aid",11411,2235,19.59
+"kitchen supplies",9620,1874,19.48
+"baking supplies decor",24786,4154,16.76
+"spices seasonings",221371,33855,15.29

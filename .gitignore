@@ -1,0 +1,6 @@
+# raw Instacart files are too big for GitHub (~700 MB)
+data/raw/
+
+# Mac and notebook junk
+.DS_Store
+.ipynb_checkpoints/

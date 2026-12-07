@@ -1,0 +1,11 @@
+product_name,department,total_items,reordered_items,reorder_rate_pct
+Banana,produce,491291,415166,84.51
+"Bag of Organic Bananas",produce,394930,329275,83.38
+"Organic Strawberries",produce,275577,214448,77.82
+"Organic Baby Spinach",produce,251705,194939,77.45
+"Organic Hass Avocado",produce,220877,176173,79.76
+"Organic Avocado",produce,184224,140270,76.14
+"Organic Whole Milk","dairy eggs",142813,118684,83.10
+"Large Lemon",produce,160792,112178,69.77
+"Organic Raspberries",produce,142603,109688,76.92
+Strawberries,produce,149445,104588,69.98
